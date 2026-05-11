@@ -1,0 +1,12 @@
+.DS_Store
+.codex/
+LOCAL_RELEASE_CONFIG.md
+script/local_apply_private_identity.sh
+script/local_sanitize_public_repo.sh
+build/
+DerivedData/
+*.xcresult
+*.dSYM
+
+xcuserdata/
+*.xcuserstate

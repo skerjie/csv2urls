@@ -1,0 +1,489 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* CSV2URLsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* CSV2URLsApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* ImportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* ImportViewModel.swift */; };
+		A10000000000000000000004 /* ConversionResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* ConversionResult.swift */; };
+		A10000000000000000000005 /* TrackURLRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* TrackURLRecord.swift */; };
+		A10000000000000000000006 /* TrackURIExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* TrackURIExtractor.swift */; };
+		A10000000000000000000007 /* SpotifyURLBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* SpotifyURLBuilder.swift */; };
+		A10000000000000000000008 /* CSVTrackImporting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* CSVTrackImporting.swift */; };
+		A10000000000000000000009 /* CSVTrackImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* CSVTrackImportService.swift */; };
+		A1000000000000000000000A /* ExportTextDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* ExportTextDocument.swift */; };
+		A1000000000000000000000B /* ImportFailure.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* ImportFailure.swift */; };
+		A1000000000000000000000C /* TrackURIExtractorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* TrackURIExtractorTests.swift */; };
+		A1000000000000000000000D /* SpotifyURLBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* SpotifyURLBuilderTests.swift */; };
+		A1000000000000000000000E /* CSVTrackImportServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* CSVTrackImportServiceTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A30000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A40000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = CSV2URLs;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* CSV2URLsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSV2URLsApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* ImportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ConversionResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionResult.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* TrackURLRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackURLRecord.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* TrackURIExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackURIExtractor.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* SpotifyURLBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyURLBuilder.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* CSVTrackImporting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVTrackImporting.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* CSVTrackImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVTrackImportService.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* ExportTextDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportTextDocument.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* ImportFailure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportFailure.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* TrackURIExtractorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackURIExtractorTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* SpotifyURLBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyURLBuilderTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* CSVTrackImportServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVTrackImportServiceTests.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* build_and_run.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = build_and_run.sh; sourceTree = "<group>"; };
+		A20000000000000000000010 /* release_dmg.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = release_dmg.sh; sourceTree = "<group>"; };
+		A20000000000000000000011 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A20000000000000000000012 /* CSV2URLs.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CSV2URLs.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000013 /* CSV2URLsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CSV2URLsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A60000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A70000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A70000000000000000000002 /* App */,
+				A70000000000000000000003 /* Features */,
+				A70000000000000000000004 /* Core */,
+				A70000000000000000000005 /* Services */,
+				A70000000000000000000006 /* Support */,
+				A70000000000000000000007 /* Tests */,
+				A70000000000000000000008 /* script */,
+				A20000000000000000000011 /* README.md */,
+				A70000000000000000000009 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A70000000000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* CSV2URLsApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000003 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A7000000000000000000000A /* Main */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000004 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A7000000000000000000000B /* Models */,
+				A7000000000000000000000C /* Parsing */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000008 /* CSVTrackImporting.swift */,
+				A20000000000000000000009 /* CSVTrackImportService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000006 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000A /* ExportTextDocument.swift */,
+				A2000000000000000000000B /* ImportFailure.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000007 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* TrackURIExtractorTests.swift */,
+				A2000000000000000000000D /* SpotifyURLBuilderTests.swift */,
+				A2000000000000000000000E /* CSVTrackImportServiceTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000008 /* script */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000F /* build_and_run.sh */,
+				A20000000000000000000010 /* release_dmg.sh */,
+			);
+			path = script;
+			sourceTree = "<group>";
+		};
+		A70000000000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000012 /* CSV2URLs.app */,
+				A20000000000000000000013 /* CSV2URLsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000A /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000002 /* ContentView.swift */,
+				A20000000000000000000003 /* ImportViewModel.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000004 /* ConversionResult.swift */,
+				A20000000000000000000005 /* TrackURLRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A7000000000000000000000C /* Parsing */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000006 /* TrackURIExtractor.swift */,
+				A20000000000000000000007 /* SpotifyURLBuilder.swift */,
+			);
+			path = Parsing;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* CSV2URLs */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXNativeTarget "CSV2URLs" */;
+			buildPhases = (
+				A90000000000000000000001 /* Sources */,
+				A60000000000000000000001 /* Frameworks */,
+				AA0000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CSV2URLs;
+			productName = CSV2URLs;
+			productReference = A20000000000000000000012 /* CSV2URLs.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000000000000000000002 /* CSV2URLsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000002 /* Build configuration list for PBXNativeTarget "CSV2URLsTests" */;
+			buildPhases = (
+				A90000000000000000000002 /* Sources */,
+				A60000000000000000000002 /* Frameworks */,
+				AA0000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AB0000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = CSV2URLsTests;
+			productName = CSV2URLsTests;
+			productReference = A20000000000000000000013 /* CSV2URLsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A40000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					A50000000000000000000002 = {
+						CreatedOnToolsVersion = 26.4;
+						TestTargetID = A50000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A80000000000000000000003 /* Build configuration list for PBXProject "CSV2URLs" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A70000000000000000000001;
+			productRefGroup = A70000000000000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* CSV2URLs */,
+				A50000000000000000000002 /* CSV2URLsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A90000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* CSV2URLsApp.swift in Sources */,
+				A10000000000000000000002 /* ContentView.swift in Sources */,
+				A10000000000000000000003 /* ImportViewModel.swift in Sources */,
+				A10000000000000000000004 /* ConversionResult.swift in Sources */,
+				A10000000000000000000005 /* TrackURLRecord.swift in Sources */,
+				A10000000000000000000006 /* TrackURIExtractor.swift in Sources */,
+				A10000000000000000000007 /* SpotifyURLBuilder.swift in Sources */,
+				A10000000000000000000008 /* CSVTrackImporting.swift in Sources */,
+				A10000000000000000000009 /* CSVTrackImportService.swift in Sources */,
+				A1000000000000000000000A /* ExportTextDocument.swift in Sources */,
+				A1000000000000000000000B /* ImportFailure.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A90000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000C /* TrackURIExtractorTests.swift in Sources */,
+				A1000000000000000000000D /* SpotifyURLBuilderTests.swift in Sources */,
+				A1000000000000000000000E /* CSVTrackImportServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AB0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* CSV2URLs */;
+			targetProxy = A30000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AC0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AC0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AC0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CSV2URLs;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 14.0;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.opensource.csv2urls;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AC0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CSV2URLs;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 14.0;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.opensource.csv2urls;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AC0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.opensource.csv2urlsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CSV2URLs.app/Contents/MacOS/CSV2URLs";
+				TEST_TARGET_NAME = CSV2URLs;
+			};
+			name = Debug;
+		};
+		AC0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.opensource.csv2urlsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CSV2URLs.app/Contents/MacOS/CSV2URLs";
+				TEST_TARGET_NAME = CSV2URLs;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXNativeTarget "CSV2URLs" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000003 /* Debug */,
+				AC0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000002 /* Build configuration list for PBXNativeTarget "CSV2URLsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000005 /* Debug */,
+				AC0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000003 /* Build configuration list for PBXProject "CSV2URLs" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000001 /* Debug */,
+				AC0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A40000000000000000000001 /* Project object */;
+}
