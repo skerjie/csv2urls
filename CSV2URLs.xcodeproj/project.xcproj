@@ -1,0 +1,183 @@
+{
+  "default-configuration": "Release",
+  "configurations": [
+    "Debug",
+    "Release",
+  ],
+  "localizations": {
+    "development": "en",
+    "supported": [
+      "Base",
+    ],
+  },
+  "files": [
+    {
+      "kind": "group",
+      "path": "App",
+      "children": [
+        { "path": "CSV2URLsApp.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+      ],
+    }, {
+      "kind": "group",
+      "path": "Features",
+      "children": [
+        {
+          "kind": "group",
+          "path": "Main",
+          "children": [
+            { "path": "ContentView.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+            { "path": "ImportViewModel.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+          ],
+        },
+      ],
+    }, {
+      "kind": "group",
+      "path": "Core",
+      "children": [
+        {
+          "kind": "group",
+          "path": "Models",
+          "children": [
+            { "path": "ConversionResult.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+            { "path": "TrackURLRecord.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+          ],
+        }, {
+          "kind": "group",
+          "path": "Parsing",
+          "children": [
+            { "path": "TrackURIExtractor.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+            { "path": "SpotifyURLBuilder.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+          ],
+        },
+      ],
+    }, {
+      "kind": "group",
+      "path": "Services",
+      "children": [
+        { "path": "CSVTrackImporting.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+        { "path": "CSVTrackImportService.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+      ],
+    }, {
+      "kind": "group",
+      "path": "Support",
+      "children": [
+        { "path": "ExportTextDocument.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+        { "path": "ImportFailure.swift", "target-membership": [ "CSV2URLs/compile-sources" ] },
+      ],
+    }, {
+      "kind": "group",
+      "path": "Tests",
+      "children": [
+        { "path": "TrackURIExtractorTests.swift", "target-membership": [ "CSV2URLsTests/compile-sources" ] },
+        { "path": "SpotifyURLBuilderTests.swift", "target-membership": [ "CSV2URLsTests/compile-sources" ] },
+        { "path": "CSVTrackImportServiceTests.swift", "target-membership": [ "CSV2URLsTests/compile-sources" ] },
+      ],
+    }, {
+      "kind": "group",
+      "path": "script",
+      "children": [
+        { "path": "build_and_run.sh" },
+        { "path": "release_dmg.sh" },
+      ],
+    },
+    { "path": "README.md" },
+    {
+      "kind": "group",
+      "name": "Products",
+      "children": [
+        { "path": "<PRODUCTS>/CSV2URLs.app", "id": "A20000000000000000000012", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/CSV2URLsTests.xctest", "id": "A20000000000000000000013", "type": "wrapper.cfbundle", "index": false },
+      ],
+    },
+  ],
+  "targets": [
+    {
+      "name": "CSV2URLs",
+      "id": "A50000000000000000000001",
+      "product": "Products/CSV2URLs.app",
+      "product-type": "application",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources",
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
+        "CURRENT_PROJECT_VERSION": "1",
+        "ENABLE_APP_SANDBOX": "NO",
+        "ENABLE_HARDENED_RUNTIME[config=Release]": "YES",
+        "ENABLE_TESTABILITY[config=Debug]": "YES",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_KEY_CFBundleDisplayName": "CSV2URLs",
+        "INFOPLIST_KEY_LSMinimumSystemVersion": "14.0",
+        "INFOPLIST_KEY_NSHumanReadableCopyright": "",
+        "INFOPLIST_KEY_NSPrincipalClass": "NSApplication",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/../Frameworks",
+        ],
+        "MACOSX_DEPLOYMENT_TARGET": "14.0",
+        "MARKETING_VERSION": "1.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "io.opensource.csv2urls",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SDKROOT": "macosx",
+        "SKIP_INSTALL": "NO",
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG",
+        "SWIFT_EMIT_LOC_STRINGS": "NO",
+        "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
+        "SWIFT_VERSION": "6.0",
+      },
+    }, {
+      "name": "CSV2URLsTests",
+      "id": "A50000000000000000000002",
+      "product": "Products/CSV2URLsTests.xctest",
+      "product-type": "bundle.unit-test",
+      "test-host-target": "CSV2URLs",
+      "dependencies": [
+        "CSV2URLs",
+      ],
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources",
+      ],
+      "build-settings": {
+        "BUNDLE_LOADER": "$(TEST_HOST)",
+        "CODE_SIGN_STYLE": "Automatic",
+        "ENABLE_TESTABILITY[config=Debug]": "YES",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/../Frameworks",
+          "@loader_path/../Frameworks",
+        ],
+        "MACOSX_DEPLOYMENT_TARGET": "14.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "io.opensource.csv2urlsTests",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SDKROOT": "macosx",
+        "SKIP_INSTALL": "YES",
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG",
+        "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
+        "SWIFT_VERSION": "6.0",
+        "TEST_HOST": "$(BUILT_PRODUCTS_DIR)/CSV2URLs.app/Contents/MacOS/CSV2URLs",
+        "TEST_TARGET_NAME": "CSV2URLs",
+      },
+    },
+  ],
+  "build-settings": {
+    "ALWAYS_SEARCH_USER_PATHS": "NO",
+    "CLANG_ENABLE_MODULES": "YES",
+    "CLANG_ENABLE_OBJC_ARC": "YES",
+    "COPY_PHASE_STRIP[config=Debug]": "NO",
+    "DEBUG_INFORMATION_FORMAT[config=Debug]": "dwarf",
+    "DEBUG_INFORMATION_FORMAT[config=Release]": "dwarf-with-dsym",
+    "ENABLE_NS_ASSERTIONS[config=Release]": "NO",
+    "GCC_C_LANGUAGE_STANDARD": "gnu17",
+    "MACOSX_DEPLOYMENT_TARGET": "14.0",
+    "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
+    "SDKROOT": "macosx",
+    "SWIFT_COMPILATION_MODE[config=Release]": "wholemodule",
+    "SWIFT_VERSION": "6.0",
+  },
+  "last-upgrade": "26.4",
+}

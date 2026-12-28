@@ -10,7 +10,7 @@ on:
 jobs:
   test:
     name: Build And Test
-    runs-on: macos-latest
+    runs-on: xcode-27
     timeout-minutes: 20
 
     steps:

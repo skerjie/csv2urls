@@ -38,7 +38,7 @@ Typical use cases:
 ## Requirements
 
 - macOS 14.0 or later
-- Xcode 26.3 or later
+- Xcode 27 or later
 
 ## Quick Start
 

@@ -20,7 +20,7 @@ Please avoid large architectural rewrites unless there is a clear functional nee
 Requirements:
 
 - macOS 14.0 or later
-- Xcode 26.3 or later
+- Xcode 27 or later
 
 Run locally:
 
